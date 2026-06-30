@@ -1,0 +1,50 @@
+/* KERATIN & CO. HAIR STYLIST — design tokens. Warm, refined, feminine.
+   Palette: warm parchment base + rose-gold accent + deep warm taupe.
+   Distinct from prior builds (Ipoh=dark brass, Swimaster=aqua, Ellie's=sage). */
+:root{
+  /* palette — warm parchment + rose-gold */
+  --parchment:   #FAF6F1;   /* warm cream ground */
+  --parchment-2: #F0E8DF;   /* section warm alt */
+  --parchment-3: #E8DDD3;   /* slightly deeper */
+  --taupe-dark:  #2E221E;   /* near-black warm taupe */
+  --taupe-deep:  #3D2E28;   /* section dark alt */
+  --taupe-card:  #4A3832;   /* card surface dark */
+  --rose-gold:   #C49A7A;   /* rose-gold signature accent */
+  --rose-deep:   #A37855;   /* deep rose-gold */
+  --rose-light:  #DEB89A;   /* light rose-gold highlight */
+  --blush:       #F5E8DE;   /* soft blush */
+  --ink:         #2E221E;   /* body text on light */
+  --ink-mid:     #6B5347;   /* mid text on light */
+  --ink-soft:    #9A8278;   /* muted text on light */
+  --cream:       #F5EDE5;   /* warm text on dark */
+  --cream-soft:  #B09485;   /* muted text on dark */
+  --line:        rgba(46,34,30,.09);
+  --line-light:  rgba(46,34,30,.06);
+  --line-dark:   rgba(255,255,255,.10);
+
+  /* type — elegant serif display + refined DM Sans body */
+  --f-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --f-body:    "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --t-hero:  clamp(3rem, 6.5vw, 5.5rem);
+  --t-h2:    clamp(1.9rem, 3.8vw, 3rem);
+  --t-h3:    clamp(1.15rem, 1.8vw, 1.5rem);
+  --t-mega:  clamp(2.2rem, 5vw, 4rem);
+  --t-body:  1.05rem;
+  --t-kicker:.70rem;
+
+  /* spacing */
+  --s-2:.5rem; --s-3:.85rem; --s-4:1.4rem; --s-5:2.2rem; --s-6:3.4rem; --s-7:clamp(4rem,9vw,7rem);
+  --maxw:1180px;
+
+  /* radii — soft, rounded (warmer than Ipoh's sharp) */
+  --r-sm:6px; --r-md:12px; --r-lg:20px; --r-pill:999px;
+
+  /* shadows — warm, soft */
+  --shadow-soft: 0 24px 64px -28px rgba(46,34,30,.22);
+  --shadow-card: 0 10px 32px -14px rgba(46,34,30,.14);
+
+  /* motion */
+  --dur:.5s;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+}
